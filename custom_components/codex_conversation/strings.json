@@ -1,0 +1,89 @@
+{
+  "title": "Codex Conversation",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Codex Conversation",
+        "description": "Configure the external Codex bridge used by Home Assistant Assist.",
+        "data": {
+          "bridge_url": "Bridge URL",
+          "output_field": "Output field",
+          "timeout": "Request timeout seconds",
+          "enable_streaming": "Enable streaming",
+          "verify_tls": "Verify TLS certificate",
+          "agent_name": "Conversation title / agent name",
+          "auth_mode": "Authentication mode"
+        }
+      },
+      "reconfigure": {
+        "title": "Reconfigure Codex Conversation",
+        "description": "Update the Codex bridge settings.",
+        "data": {
+          "bridge_url": "Bridge URL",
+          "output_field": "Output field",
+          "timeout": "Request timeout seconds",
+          "enable_streaming": "Enable streaming",
+          "verify_tls": "Verify TLS certificate",
+          "agent_name": "Conversation title / agent name",
+          "auth_mode": "Authentication mode"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Update Codex bridge authentication",
+        "description": "Update the Codex bridge connection and authentication settings.",
+        "data": {
+          "bridge_url": "Bridge URL",
+          "output_field": "Output field",
+          "timeout": "Request timeout seconds",
+          "enable_streaming": "Enable streaming",
+          "verify_tls": "Verify TLS certificate",
+          "agent_name": "Conversation title / agent name",
+          "auth_mode": "Authentication mode"
+        }
+      },
+      "basic_auth": {
+        "title": "Codex bridge Basic Auth",
+        "description": "Enter the Basic Auth credentials for the Codex bridge.",
+        "data": {
+          "username": "Username",
+          "password": "Password"
+        }
+      },
+      "basic_auth_reconfigure": {
+        "title": "Codex bridge Basic Auth",
+        "description": "Re-enter the Basic Auth credentials for the Codex bridge.",
+        "data": {
+          "username": "Username",
+          "password": "Password"
+        }
+      },
+      "basic_auth_reauth": {
+        "title": "Codex bridge Basic Auth",
+        "description": "Update the Basic Auth credentials for the Codex bridge.",
+        "data": {
+          "username": "Username",
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "already_configured": "This Codex bridge URL is already configured.",
+      "cannot_connect": "Could not connect to the Codex bridge.",
+      "invalid_auth": "The Codex bridge rejected the credentials.",
+      "invalid_response": "The Codex bridge returned an invalid health response.",
+      "invalid_url": "Enter a valid http or https bridge URL without credentials, query string, or fragment.",
+      "required": "This field is required.",
+      "ssl_error": "TLS certificate verification failed for the Codex bridge.",
+      "timeout": "The Codex bridge health check timed out.",
+      "unknown": "Unexpected error."
+    }
+  },
+  "selector": {
+    "auth_mode": {
+      "options": {
+        "none": "None",
+        "basic": "Basic Auth"
+      }
+    }
+  }
+}

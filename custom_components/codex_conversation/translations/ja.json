@@ -1,0 +1,89 @@
+{
+  "title": "Codex Conversation",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Codex Conversation",
+        "description": "Home Assistant Assist から利用する外部 Codex bridge を設定します。",
+        "data": {
+          "bridge_url": "Bridge URL",
+          "output_field": "出力フィールド",
+          "timeout": "リクエストタイムアウト秒",
+          "enable_streaming": "ストリーミングを有効化",
+          "verify_tls": "TLS証明書を検証",
+          "agent_name": "会話タイトル / エージェント名",
+          "auth_mode": "認証方式"
+        }
+      },
+      "reconfigure": {
+        "title": "Codex Conversation を再設定",
+        "description": "Codex bridge の設定を更新します。",
+        "data": {
+          "bridge_url": "Bridge URL",
+          "output_field": "出力フィールド",
+          "timeout": "リクエストタイムアウト秒",
+          "enable_streaming": "ストリーミングを有効化",
+          "verify_tls": "TLS証明書を検証",
+          "agent_name": "会話タイトル / エージェント名",
+          "auth_mode": "認証方式"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Codex bridge 認証を更新",
+        "description": "Codex bridge の接続設定と認証情報を更新します。",
+        "data": {
+          "bridge_url": "Bridge URL",
+          "output_field": "出力フィールド",
+          "timeout": "リクエストタイムアウト秒",
+          "enable_streaming": "ストリーミングを有効化",
+          "verify_tls": "TLS証明書を検証",
+          "agent_name": "会話タイトル / エージェント名",
+          "auth_mode": "認証方式"
+        }
+      },
+      "basic_auth": {
+        "title": "Codex bridge Basic Auth",
+        "description": "Codex bridge の Basic Auth 認証情報を入力してください。",
+        "data": {
+          "username": "ユーザー名",
+          "password": "パスワード"
+        }
+      },
+      "basic_auth_reconfigure": {
+        "title": "Codex bridge Basic Auth",
+        "description": "Codex bridge の Basic Auth 認証情報を再入力してください。",
+        "data": {
+          "username": "ユーザー名",
+          "password": "パスワード"
+        }
+      },
+      "basic_auth_reauth": {
+        "title": "Codex bridge Basic Auth",
+        "description": "Codex bridge の Basic Auth 認証情報を更新してください。",
+        "data": {
+          "username": "ユーザー名",
+          "password": "パスワード"
+        }
+      }
+    },
+    "error": {
+      "already_configured": "この Codex bridge URL はすでに設定されています。",
+      "cannot_connect": "Codex bridge に接続できませんでした。",
+      "invalid_auth": "Codex bridge が認証情報を拒否しました。",
+      "invalid_response": "Codex bridge の health 応答が不正です。",
+      "invalid_url": "認証情報、クエリ文字列、フラグメントを含まない有効な http または https の bridge URL を入力してください。",
+      "required": "この項目は必須です。",
+      "ssl_error": "Codex bridge の TLS 証明書検証に失敗しました。",
+      "timeout": "Codex bridge の health check がタイムアウトしました。",
+      "unknown": "予期しないエラーです。"
+    }
+  },
+  "selector": {
+    "auth_mode": {
+      "options": {
+        "none": "なし",
+        "basic": "Basic Auth"
+      }
+    }
+  }
+}

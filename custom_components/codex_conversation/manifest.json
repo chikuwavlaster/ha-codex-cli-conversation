@@ -1,0 +1,13 @@
+{
+  "domain": "codex_conversation",
+  "name": "Codex Conversation",
+  "codeowners": ["@chikuwavlaster"],
+  "config_flow": true,
+  "dependencies": ["conversation"],
+  "documentation": "https://github.com/chikuwavlaster/ha-codex-cli-conversation",
+  "integration_type": "service",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/chikuwavlaster/ha-codex-cli-conversation/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}
